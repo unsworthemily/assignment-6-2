@@ -16,12 +16,12 @@
     margin-left: 20px;
     margin-bottom: 10px;
     margin-right: 20px;
-    display: flex;
+    display: inline-flex;
     justify-content: flex-start;
     align-items: flex-end;
     background-color: #F48C06;
     border-radius: 5px;
-    position: relative;
+    padding: 0px;
 }
 
 .box-1_box{
@@ -29,7 +29,6 @@
     height: 78px;
     background-color: #9D0208;
     border-radius: 5px;
-    justify-content: space-between;
     align-content: end;
     margin-left: 20px;
     margin-bottom: 20px;
@@ -47,6 +46,7 @@
     align-items: stretch;
     background-color: #F48C06;
     border-radius: 5px;
+    padding: 0px;
 }
 
 .box-2_box{
@@ -54,7 +54,6 @@
     height: 120px;
     background-color: #9D0208;
     border-radius: 5px;
-    justify-content: space-between;
     margin-left: 20px;
     margin-bottom: 20px;
     margin-top: 20px;
@@ -72,6 +71,7 @@
     align-items: center;
     background-color: #F48C06;
     border-radius: 5px;
+    padding: 20px;
 }
 
 .box-3_box{
@@ -79,7 +79,6 @@
     height: 78px;
     background-color: #9D0208;
     border-radius: 5px;
-    justify-content: space-between;
     margin-left: 20px;
     margin-bottom: 20px;
     margin-top: 20px;
@@ -93,9 +92,10 @@
     margin-bottom: 10px;
     margin-right: 20px;
     display: inline-flex;
-    justify-content: flex-start;
+    justify-content: space-between;
     background-color: #F48C06;
     border-radius: 5px;
+    padding-right: 20px;
 }
 
 
@@ -104,7 +104,8 @@
     height: 78px;
     background-color: #9D0208;
     border-radius: 5px;
-    justify-content: space-between;
+    justify-items: flex-start;
+    align-items: flex-start;
     margin-left: 20px;
     margin-bottom: 20px;
     margin-top: 20px;
@@ -114,15 +115,13 @@
 .flex-child-yellow-box-5{
     width: 468px;
     height: 160px;
-    margin-top: 20px;
-    margin-left: 20px;
-    margin-right: 20px;
-    margin-bottom: 10px;
+    margin: 20px;
     display: inline-flex;
-    justify-content: flex-start;
+    justify-content: space-around;
     align-items: flex-end;
     background-color: #F48C06;
     border-radius: 5px;
+    padding: 20px;
 }
 
 .box-5_box{
@@ -143,15 +142,18 @@
 .flex-child-yellow-box-6{
     width: 468px;
     height: 160px;
-    margin-top: 20px;
-    margin-left: 20px;
-    margin-right: 20px;
-    margin-bottom: 20px;
     display: inline-flex;
     justify-content: flex-start;
     align-items: flex-end;
     background-color: #F48C06;
     border-radius: 5px;
+    margin: 20px;
+    min-height: 100px;
+    min-width: 100px;
+    flex-grow: 2;
+    padding-right: 40px;
+    padding-left: 25px;
+}
 }
 
 
